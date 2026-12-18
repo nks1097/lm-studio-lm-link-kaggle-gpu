@@ -1,0 +1,25 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+
+# Models & temporary downloads
+*.gguf
+models/
+downloads/
+
+# OS
+.DS_Store
+Thumbs.db
